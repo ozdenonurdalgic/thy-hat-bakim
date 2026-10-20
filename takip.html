@@ -1,0 +1,55 @@
+<!doctype html>
+<!-- © 2026 Liva Nur Maden ve Ozden Onur Dalgic. Tüm hakları saklıdır. Bkz. LICENSE. -->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hat Bakım Takip — Demo</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tracker.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f1720">
+<meta name="author" content="Liva Nur Maden, Ozden Onur Dalgic">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body class="tracker">
+<header class="bar">
+  <div class="brand">
+    <strong>Hat Bakım Takip</strong>
+    <span class="demo-badge">DEMO · hayali veriler</span>
+  </div>
+  <nav class="top-nav">
+    <a class="nav-link" href="index.html">← 3D görüntüleyici</a>
+    <button id="reset" class="btn small">Demo verisini sıfırla</button>
+  </nav>
+</header>
+
+<div class="tabs" role="tablist">
+  <button role="tab" data-tab="fleet">Filo</button>
+  <button role="tab" data-tab="defects">Arızalar ve MEL</button>
+  <button role="tab" data-tab="sched">Planlı bakım</button>
+  <button role="tab" data-tab="llp">Ömürlü parçalar</button>
+  <button role="tab" data-tab="log">Kayıt geçmişi</button>
+  <button role="tab" data-tab="product">Ürün mimarisi</button>
+</div>
+
+<main id="view" class="page"></main>
+
+<div id="drawer" class="drawer" hidden>
+  <div class="drawer-panel" role="dialog" aria-modal="true">
+    <button class="drawer-close" data-close="1" aria-label="Kapat">×</button>
+    <div id="drawer-body"></div>
+  </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+
+<footer class="credit">© 2026 Hazırlayanlar: Liva Nur Maden · Ozden Onur Dalgic</footer>
+
+<script src="tracker-data.js"></script>
+<script src="tracker.js"></script>
+<script src="tracker-views.js"></script>
+<script src="pwa.js"></script>
+</body>
+</html>

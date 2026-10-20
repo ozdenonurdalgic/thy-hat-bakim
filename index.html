@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- © 2026 Liva Nur Maden ve Ozden Onur Dalgic. Tüm hakları saklıdır. Bkz. LICENSE. -->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>737 MAX 8 Hat Bakım</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f1720">
+<meta name="author" content="Liva Nur Maden, Ozden Onur Dalgic">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <label for="type" class="sr">Uçak tipi</label>
+    <select id="type"></select>
+    <span>Hat Bakım Görüntüleyici</span>
+    <span id="type-facts" class="facts"></span>
+  </div>
+  <a class="nav-link" href="takip.html">Bakım Takip (demo) →</a>
+  <div class="hint">Sürükle: döndür · Tekerlek: yakınlaştır · Tıkla: bölüm seç</div>
+</header>
+
+<main class="layout">
+  <div id="viewer" class="viewer">
+    <div id="label" class="hover-label" hidden></div>
+  </div>
+  <aside id="panel" class="panel">
+    <p class="muted">Uçak üzerinde bir bölüme tıklayın.</p>
+  </aside>
+</main>
+
+<footer class="credit">© 2026 Hazırlayanlar: Liva Nur Maden · Ozden Onur Dalgic</footer>
+
+<script src="vendor/three/three.min.js"></script>
+<script src="vendor/three/OrbitControls.js"></script>
+<script src="vendor/three/BufferGeometryUtils.js"></script>
+<script src="vendor/three/RoomEnvironment.js"></script>
+<script src="parts.js"></script>
+<script src="parts-cabin.js"></script>
+<script src="data.js"></script>
+<script src="data-fuselage.js"></script>
+<script src="data-tail-engine.js"></script>
+<script src="data-wings.js"></script>
+<script src="data-gear-doors.js"></script>
+<script src="data-common.js"></script>
+<script src="data-a320.js"></script>
+<script src="data-a330.js"></script>
+<script src="data-b787.js"></script>
+<script src="data-cabin.js"></script>
+<script src="data-systems.js"></script>
+<script src="data-systems2.js"></script>
+<script src="data-systems3.js"></script>
+<script src="names.js"></script>
+<script src="inspections.js"></script>
+<script src="groups.js"></script>
+<script src="img/credits.js" onerror="window.IMAGE_CREDITS = {}"></script>
+<script src="geom.js"></script>
+<script src="model-engine-gear.js"></script>
+<script src="model-cabin.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+<script src="pwa.js"></script>
+</body>
+</html>

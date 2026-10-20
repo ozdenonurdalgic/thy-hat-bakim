@@ -1,0 +1,39 @@
+Telif Hakkı (c) 2026 Liva Nur Maden ve Ozden Onur Dalgic. Tüm hakları saklıdır.
+
+Bu yazılımın (kaynak kodu, 3D modeller, veri dosyaları ve arayüz dahil) telif hakkı
+yukarıda adı geçen yazarlara aittir.
+
+İzin verilenler:
+  - Yazılımı ücretsiz olarak görüntülemek ve çalıştırmak.
+  - Kurum içi eğitim ve tanıtım amacıyla kullanmak ve kurum içinde dağıtmak.
+    Bu durumda yazar adları ve bu lisans metni korunmalıdır.
+
+Yazarların yazılı izni olmadan yapılamayacaklar:
+  - Yazılımı ya da bir bölümünü satmak, lisanslamak veya ücretli bir ürün ya da hizmetin
+    parçası yapmak.
+  - Değiştirilmiş sürümleri kurum dışına dağıtmak.
+  - Yazar adlarını ve telif bildirimlerini kaldırmak.
+
+Yazılım "olduğu gibi" sunulur ve hiçbir garanti verilmez. Yazılım eğitim ve tanıtım
+amaçlıdır; bakım işlerinde geçerli AMM, IPC ve MEL esas alınır. Yazarlar, kullanımdan
+doğan hiçbir zarardan sorumlu değildir.
+
+Üçüncü taraf bileşenler kendi lisanslarına tabidir; bkz. THIRD_PARTY_NOTICES.md.
+
+----------------------------------------------------------------------------------
+
+Copyright (c) 2026 Liva Nur Maden and Ozden Onur Dalgic. All rights reserved.
+
+Permitted: viewing and running the software free of charge; using and distributing it
+within an organisation for internal training and familiarisation, provided the author
+names and this notice are kept.
+
+Not permitted without the authors' written consent: selling or licensing the software or
+any part of it, or including it in a paid product or service; distributing modified
+versions outside the organisation; removing author names or copyright notices.
+
+The software is provided "as is", without warranty of any kind. It is for training and
+familiarisation only; maintenance work must follow the applicable AMM, IPC and MEL.
+The authors accept no liability for any damage arising from its use.
+
+Third-party components are subject to their own licences; see THIRD_PARTY_NOTICES.md.
