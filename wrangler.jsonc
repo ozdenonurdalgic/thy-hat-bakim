@@ -1,0 +1,7 @@
+// Canlı site: https://b737-hat-bakim.ozden-onur-dalgic.workers.dev
+// Yayın: node paket/web-kopyala.mjs .yayin && cp paket/sunucu/_headers .yayin/ && npx wrangler deploy
+{
+  "name": "b737-hat-bakim",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./.yayin" }
+}

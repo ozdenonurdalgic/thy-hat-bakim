@@ -3,3 +3,4 @@
 node_modules/
 paket/*/www/
 paket/masaustu/dist/
+.yayin/
