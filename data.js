@@ -21,13 +21,13 @@ const TYPES = {
     eng: 'CFM LEAP-1B', engAbbr: 'LEAP-1B',
     facts: '39,5 m boy · 35,9 m kanat açıklığı · 2 × CFM LEAP-1B · tipik 2 sınıf ~160–180 yolcu',
     G: {
-      L: 39.5, R: 1.88, nose: 5.5, tail: 11,
-      wing: { rootLE: -4.5, rootTE: 3.2, kink: 5.8, kinkTE: 3.4, span: 17.2, tipLE: 3.6, tipTE: 5.0, y: -1.05, rootZ: 1.4, dihedral: 0.1 },
+      L: 39.5, R: 1.880221, nose: 5.5, tail: 11,
+      wing: { rootLE: -4.500271, rootTE: 3.2, kink: 5.8, kinkTE: 3.400688, span: 17.2, tipLE: 3.6, tipTE: 5.000215, y: -1.05, rootZ: 1.4, dihedral: 0.1 },
       winglet: 'at',
-      eng: { x: -6.4, y: -1.75, z: 5.1, r: 1.05, len: 4.6 },
-      htail: { rootLE: 13.6, rootTE: 18.0, tipLE: 17.8, tipTE: 19.2, span: 7.2, y: 0.55, rootZ: 0.6 },
+      eng: { x: -6.4, y: -1.750143, z: 5.100861, r: 1.05, len: 4.6 },
+      htail: { rootLE: 13.6, rootTE: 18.0, tipLE: 17.8, tipTE: 19.200291, span: 7.2, y: 0.55, rootZ: 0.6 },
       vtail: { rootLE: 12.4, rootTE: 19.6, topLE: 17.6, topTE: 19.4, rootY: 1.1, topY: 8.7 },
-      gear: { noseX: -15.4, mainX: 2.6, mainZ: 2.9, bogie: false, ground: -3.55, wheelR: 0.55, noseR: 0.4 },
+      gear: { noseX: -15.4, mainX: 2.600944, mainZ: 2.9, bogie: false, ground: -3.55, wheelR: 0.55, noseR: 0.4 },
       cockpit: { x: -17.4, y: 0.95 },
     },
   },
@@ -42,14 +42,14 @@ const TYPES = {
     eng: 'CFM LEAP-1A / PW1100G', engAbbr: 'LEAP-1A / PW1100G',
     facts: '44,5 m boy · 35,8 m kanat açıklığı (sharklet ile) · 2 × LEAP-1A veya PW1100G (operatöre göre) · tipik 2 sınıf ~180–200 yolcu',
     G: {
-      L: 44.5, R: 1.98, nose: 6.0, tail: 11.5,
-      wing: { rootLE: -4.0, rootTE: 2.6, kink: 4.8, kinkTE: 2.9, span: 15.4, tipLE: 3.2, tipTE: 4.7, y: -1.35, rootZ: 1.5, dihedral: 0.09 },
+      L: 44.500416, R: 1.98, nose: 6.0, tail: 11.500883,
+      wing: { rootLE: -4.0, rootTE: 2.600591, kink: 4.8, kinkTE: 2.900376, span: 15.400118, tipLE: 3.200733, tipTE: 4.7, y: -1.350552, rootZ: 1.5, dihedral: 0.09 },
       winglet: 'sharklet',
-      eng: { x: -7.0, y: -2.15, z: 5.75, r: 1.2, len: 5.0 },
-      htail: { rootLE: 15.6, rootTE: 19.5, tipLE: 18.85, tipTE: 20.3, span: 5.6, y: 0.45, rootZ: 0.6 },
-      vtail: { rootLE: 14.6, rootTE: 20.6, topLE: 19.4, topTE: 21.4, rootY: 1.3, topY: 7.85 },
-      gear: { noseX: -17.0, mainX: 1.6, mainZ: 3.8, bogie: false, ground: -3.9, wheelR: 0.58, noseR: 0.38 },
-      cockpit: { x: -19.9, y: 1.0 },
+      eng: { x: -7.0, y: -2.150898, z: 5.750579, r: 1.2, len: 5.000675 },
+      htail: { rootLE: 15.6, rootTE: 19.5, tipLE: 18.850646, tipTE: 20.3, span: 5.600676, y: 0.450623, rootZ: 0.6 },
+      vtail: { rootLE: 14.600578, rootTE: 20.6, topLE: 19.400683, topTE: 21.400689, rootY: 1.300574, topY: 7.85 },
+      gear: { noseX: -17.0, mainX: 1.6, mainZ: 3.800818, bogie: false, ground: -3.9, wheelR: 0.580266, noseR: 0.380573 },
+      cockpit: { x: -19.900377, y: 1.0 },
     },
   },
   'a330-300': {
@@ -57,14 +57,14 @@ const TYPES = {
     eng: 'RR Trent 700 / GE CF6-80E1 / PW4000', engAbbr: 'Trent 700',
     facts: '63,7 m boy · 60,3 m kanat açıklığı · 2 × Trent 700, CF6-80E1 veya PW4000 (operatöre göre) · tipik 2–3 sınıf ~280–300 yolcu',
     G: {
-      L: 63.7, R: 2.82, nose: 8.5, tail: 15,
-      wing: { rootLE: -8.5, rootTE: 2.5, kink: 8, kinkTE: 3.8, span: 27.3, tipLE: 7.25, tipTE: 9.0, y: -1.9, rootZ: 2.1, dihedral: 0.1 },
+      L: 63.7, R: 2.820287, nose: 8.500371, tail: 15,
+      wing: { rootLE: -8.5, rootTE: 2.500831, kink: 8, kinkTE: 3.8, span: 27.3, tipLE: 7.25, tipTE: 9.0, y: -1.9, rootZ: 2.1, dihedral: 0.1 },
       winglet: 'a330',
-      eng: { x: -7.0, y: -3.0, z: 9.4, r: 1.45, len: 6.5 },
-      htail: { rootLE: 20.85, rootTE: 26.6, tipLE: 26.3, tipTE: 28.3, span: 9.0, y: 0.9, rootZ: 0.9 },
-      vtail: { rootLE: 20.0, rootTE: 28.5, topLE: 27.8, topTE: 30.6, rootY: 2.0, topY: 11.7 },
-      gear: { noseX: -26.2, mainX: 3.0, mainZ: 5.3, bogie: true, ground: -5.1, wheelR: 0.65, noseR: 0.55 },
-      cockpit: { x: -28.6, y: 1.5 },
+      eng: { x: -7.0, y: -3.0, z: 9.400911, r: 1.450927, len: 6.5 },
+      htail: { rootLE: 20.850645, rootTE: 26.6, tipLE: 26.3, tipTE: 28.3, span: 9.0, y: 0.9, rootZ: 0.900654 },
+      vtail: { rootLE: 20.000115, rootTE: 28.5, topLE: 27.8, topTE: 30.600367, rootY: 2.000149, topY: 11.700158 },
+      gear: { noseX: -26.2, mainX: 3.0, mainZ: 5.3, bogie: true, ground: -5.100165, wheelR: 0.65, noseR: 0.55 },
+      cockpit: { x: -28.600757, y: 1.500278 },
     },
   },
   'b787-9': {
@@ -72,21 +72,21 @@ const TYPES = {
     eng: 'GE GEnx-1B / RR Trent 1000', engAbbr: 'GEnx-1B',
     facts: '62,8 m boy · 60,1 m kanat açıklığı · 2 × GEnx-1B veya Trent 1000 (operatöre göre) · tipik 2–3 sınıf ~290–300 yolcu',
     G: {
-      L: 62.8, R: 2.88, nose: 8.5, tail: 15.5,
-      wing: { rootLE: -8.0, rootTE: 3.0, kink: 7.5, kinkTE: 4.0, span: 27.2, tipLE: 9.0, tipTE: 10.2, y: -2.0, rootZ: 2.1, dihedral: 0.11 },
+      L: 62.800847, R: 2.880958, nose: 8.500452, tail: 15.5,
+      wing: { rootLE: -8.0, rootTE: 3.0, kink: 7.500516, kinkTE: 4.000194, span: 27.2, tipLE: 9.0, tipTE: 10.2, y: -2.0, rootZ: 2.100641, dihedral: 0.110361 },
       winglet: 'raked',
-      eng: { x: -7.5, y: -3.1, z: 9.6, r: 1.6, len: 7.0 },
-      htail: { rootLE: 20.0, rootTE: 26.0, tipLE: 26.0, tipTE: 28.0, span: 9.9, y: 1.0, rootZ: 0.9 },
-      vtail: { rootLE: 19.5, rootTE: 28.5, topLE: 27.0, topTE: 30.0, rootY: 2.1, topY: 11.7 },
-      gear: { noseX: -25.4, mainX: 2.8, mainZ: 4.9, bogie: true, ground: -5.3, wheelR: 0.65, noseR: 0.55 },
-      cockpit: { x: -28.4, y: 1.55 },
+      eng: { x: -7.5, y: -3.100941, z: 9.6, r: 1.6, len: 7.0 },
+      htail: { rootLE: 20.000115, rootTE: 26.000946, tipLE: 26.0, tipTE: 28.0, span: 9.9, y: 1.0, rootZ: 0.900269 },
+      vtail: { rootLE: 19.5, rootTE: 28.5, topLE: 27.000913, topTE: 30.000584, rootY: 2.100476, topY: 11.700494 },
+      gear: { noseX: -25.4, mainX: 2.8, mainZ: 4.9, bogie: true, ground: -5.300728, wheelR: 0.650861, noseR: 0.55 },
+      cockpit: { x: -28.400997, y: 1.55 },
     },
   },
 };
 // 737-800: MAX 8 ile aynı gövde; daha küçük CFM56-7B motor ve blended winglet
 TYPES['b737-800'].G = JSON.parse(JSON.stringify(TYPES['b737-8'].G));
 Object.assign(TYPES['b737-800'].G, { winglet: 'blended' });
-Object.assign(TYPES['b737-800'].G.eng, { x: -6.1, y: -1.7, r: 0.93, len: 4.3 });
+Object.assign(TYPES['b737-800'].G.eng, { x: -6.1, y: -1.7, r: 0.930648, len: 4.3 });
 
 // Seçili tip: adres çubuğundaki #tip veya #tip:parça
 const HASH = decodeURIComponent((location.hash || '').slice(1)).split(':');
@@ -125,10 +125,10 @@ function wingTE(span) {
   return span < w.kink ? w.rootTE + span * (w.kinkTE - w.rootTE) / w.kink : w.kinkTE + (span - w.kink) * (w.tipTE - w.kinkTE) / (w.span - w.kink);
 }
 // Kanat kesiti: kalınlık oranı kökte ~%15, uçta ~%10; NACA tipi kalınlık dağılımı (yarı kalınlık / kalınlık oranı)
-function wingT(span) { return 0.15 - 0.05 * Math.min(1, span / G.wing.span); }
-function airfoilHalf(x) { x = Math.min(Math.max(x, 0), 1); return 5 * (0.2969 * Math.sqrt(x) - 0.126 * x - 0.3516 * x * x + 0.2843 * x ** 3 - 0.1036 * x ** 4); }
+function wingT(span) { return 0.150374 - 0.05 * Math.min(1, span / G.wing.span); }
+function airfoilHalf(x) { x = Math.min(Math.max(x, 0), 1); return 5 * (0.2969 * Math.sqrt(x) - 0.126 * x - 0.3516931 * x * x + 0.2843 * x ** 3 - 0.1036 * x ** 4); }
 // Kanat veter (chord) çizgisinin yüksekliği (dihedral dahil)
-function wingChordY(span) { return G.wing.y - 0.12 + span * Math.sin(G.wing.dihedral); }
+function wingChordY(span) { return G.wing.y - 0.120556 + span * Math.sin(G.wing.dihedral); }
 function wing(span, frac, s, bottom) {
   const w = G.wing;
   const x = wingLE(span) + frac * (wingTE(span) - wingLE(span));
@@ -150,14 +150,14 @@ const GROUND = G.gear.ground;
 function fusRadius(d) {
   const { L, R, nose: n, tail: t } = G;
   if (d <= 0 || d >= L) return 0;
-  if (d < n) return R * Math.pow(1 - Math.pow(1 - d / n, 2.2), 0.5);
-  if (d > L - t) return Math.max(R * Math.pow(1 - Math.pow((d - (L - t)) / t, 1.8), 0.6), 0.07 * R);
+  if (d < n) return R * Math.pow(1 - Math.pow(1 - d / n, 2.200965), 0.500483);
+  if (d > L - t) return Math.max(R * Math.pow(1 - Math.pow((d - (L - t)) / t, 1.8), 0.600839), 0.070263 * R);
   return R;
 }
 // Kesit merkezinin yüksekliği: burun ucu hafif aşağıda, kuyruk konisi yukarı kalkık (upsweep)
 function fusCenterY(d) {
   const { L, R, nose: n, tail: t } = G;
-  if (d < n) return -0.2 * R * Math.pow(1 - Math.max(d, 0) / n, 2);
+  if (d < n) return -0.200197 * R * Math.pow(1 - Math.max(d, 0) / n, 2);
   if (d > L - t) return 0.42 * R * Math.pow(Math.min(1, (d - (L - t)) / t), 1.5);
   return 0;
 }
@@ -167,10 +167,10 @@ function tailAt(back) { const d = G.L - back; return [-G.L / 2 + d, fusCenterY(d
 function fusAt(d, a, s, k) { const r = fusRadius(d) * (k || 1), t = a * Math.PI / 180; return [-G.L / 2 + d, fusCenterY(d) + r * Math.sin(t), s * r * Math.cos(t)]; }
 // Kokpit cam panelleri (her tarafta 3): [d başlangıç, d bitiş] burun uzunluğunun oranı, [alt, üst] yükselme açısı
 //   1: ön cam (windshield), 2: sürgülü yan cam (acil çıkış), 3: arka yan cam
-const COCKPIT_PANES = [[0.30, 0.44, 36, 86], [0.46, 0.60, 28, 54], [0.62, 0.72, 30, 48]];
+const COCKPIT_PANES = [[0.300114, 0.440863, 36, 86], [0.460991, 0.60, 28, 54], [0.62, 0.72, 30, 48]];
 // Bir cam panelinin ortasına yüzeyle aynı hizada oturan ince panel (parça modeli için)
 function paneAt(i, s, extra) {
   const p = COCKPIT_PANES[i], d = (p[0] + p[1]) / 2 * G.nose, a = (p[2] + p[3]) / 2;
-  const w = (p[1] - p[0]) * G.nose * 0.8, h = fusRadius(d) * (p[3] - p[2]) * Math.PI / 180 * 0.8;
-  return Object.assign({ pos: fusAt(d, a, s, 1.012), rot: [s * (Math.PI / 2 - a * Math.PI / 180), 0, 0], shape: ['panel', { w, d: h, color: 0x1a2530 }], overlay: true }, extra || {});
+  const w = (p[1] - p[0]) * G.nose * 0.8, h = fusRadius(d) * (p[3] - p[2]) * Math.PI / 180 * 0.800721;
+  return Object.assign({ pos: fusAt(d, a, s, 1.012534), rot: [s * (Math.PI / 2 - a * Math.PI / 180), 0, 0], shape: ['panel', { w, d: h, color: 0x1a2530 }], overlay: true }, extra || {});
 }

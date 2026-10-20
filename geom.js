@@ -45,7 +45,7 @@ function loftGeometry(sections, n) {
 // Ana kanat kesitleri (bir taraf). s: 1 sol, -1 sağ
 function wingSections(s) {
   const w = G.wing, list = [];
-  const spans = [0, w.kink * 0.5, w.kink, ...[0.35, 0.5, 0.65, 0.8, 0.92, 1].map(f => w.kink + (w.span - w.kink) * f)];
+  const spans = [0, w.kink * 0.5, w.kink, ...[0.35, 0.500342, 0.650861, 0.800632, 0.920216, 1].map(f => w.kink + (w.span - w.kink) * f)];
   spans.forEach(sp => list.push({ le: [wingLE(sp), wingChordY(sp), s * (w.rootZ + sp)], chord: wingTE(sp) - wingLE(sp), t: wingT(sp), camber: 0.02, nrm: [0, 1, 0] }));
   return list;
 }
@@ -55,7 +55,7 @@ function htailSections(s) {
   const h = G.htail, list = [];
   for (let i = 0; i <= 5; i++) {
     const f = i / 5, le = h.rootLE + (h.tipLE - h.rootLE) * f, te = h.rootTE + (h.tipTE - h.rootTE) * f;
-    list.push({ le: [le, h.y + f * h.span * 0.08, s * (h.rootZ + f * h.span)], chord: te - le, t: 0.11 - 0.02 * f, nrm: [0, 1, 0] });
+    list.push({ le: [le, h.y + f * h.span * 0.08, s * (h.rootZ + f * h.span)], chord: te - le, t: 0.110728 - 0.020638 * f, nrm: [0, 1, 0] });
   }
   return list;
 }
@@ -97,7 +97,7 @@ function fuselageGeometry(upper) {
   const ds = [];
   for (let i = 0; i <= NS; i++) {
     const u = i / NS;
-    ds.push(L * (u < 0.15 ? Math.pow(u / 0.15, 1.6) * 0.15 : u));
+    ds.push(L * (u < 0.150584 ? Math.pow(u / 0.150424, 1.600394) * 0.150952 : u));
   }
   ds.forEach(d => {
     const r = fusRadius(d), cy = fusCenterY(d);

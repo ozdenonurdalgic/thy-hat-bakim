@@ -1,7 +1,7 @@
 /* © 2026 Liva Nur Maden ve Ozden Onur Dalgic. Tüm hakları saklıdır. Bkz. LICENSE. */
 // Service worker: tüm dosyaları ilk açılışta önbelleğe alır, sonra ağsız çalışır.
 // ASSETS listesi ve sürüm `node scripts/sw-assets.mjs` ile üretilir; dosya ekleyince yeniden çalıştırın.
-const VERSION = '20200ed9f7';
+const VERSION = '98d9cf0e09';
 const CACHE = 'hat-bakim-' + VERSION;
 const ASSETS = [
   "./",

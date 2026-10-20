@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 import { join, relative } from 'node:path';
 
 const root = new URL('..', import.meta.url).pathname;
-const skip = new Set(['.wrangler', 'scripts', '.git', 'sw.js', 'sw.js.in', 'README.md', 'LICENSE', 'AUTHORS', 'THIRD_PARTY_NOTICES.md', '.gitignore', '.DS_Store']);
+const skip = new Set(['.wrangler', 'scripts', 'paket', 'node_modules', '.git', 'sw.js', 'sw.js.in', 'README.md', 'LICENSE', 'AUTHORS', 'THIRD_PARTY_NOTICES.md', '.gitignore', '.DS_Store']);
 const files = [];
 (function walk(dir) {
   for (const n of readdirSync(dir).sort()) {
