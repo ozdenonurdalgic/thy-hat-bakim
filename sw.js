@@ -55,7 +55,11 @@ const ASSETS = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  // Yönlendirilmiş yanıtlar (ör. index.html → /) sayfa olarak sunulamaz; temiz kopyası saklanır
+  e.waitUntil(caches.open(CACHE).then(c => Promise.all(ASSETS.map(u => fetch(u).then(r => {
+    if (!r.ok) throw new Error(u + ' ' + r.status);
+    return c.put(u, r.redirected ? new Response(r.body, { status: r.status, statusText: r.statusText, headers: r.headers }) : r);
+  })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
