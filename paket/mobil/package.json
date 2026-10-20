@@ -1,0 +1,23 @@
+{
+  "name": "hat-bakim-mobil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hat Bakım Görüntüleyici: Android ve iPad paketi",
+  "author": "Liva Nur Maden, Ozden Onur Dalgic",
+  "license": "SEE LICENSE IN ../../LICENSE",
+  "scripts": {
+    "web": "node ../web-kopyala.mjs www",
+    "esitle": "npm run web && cap sync",
+    "apk": "npm run esitle && cd android && ./gradlew assembleDebug",
+    "apk-imzali": "npm run esitle && cd android && ./gradlew bundleRelease assembleRelease",
+    "ios": "npm run esitle && cap open ios"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.3"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.5.3",
+    "@capacitor/core": "^8.5.3",
+    "@capacitor/ios": "^8.5.3"
+  }
+}

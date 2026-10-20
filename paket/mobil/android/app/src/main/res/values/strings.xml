@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Hat Bakım</string>
+    <string name="title_activity_main">Hat Bakım</string>
+    <string name="package_name">tr.dalgicmaden.hatbakim</string>
+    <string name="custom_url_scheme">tr.dalgicmaden.hatbakim</string>
+</resources>

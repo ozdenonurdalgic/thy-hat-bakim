@@ -64,6 +64,7 @@ Not: `*.pages.dev` adresi bazı Türkiye ağlarında açılmıyor; Worker adresi
 - three.js r147 `vendor/three/` altında; dışarıya istek yoktur.
 - `manifest.webmanifest` + `sw.js`: ilk açılışta tüm dosyalar önbelleğe alınır, sonra internet olmadan çalışır. Tablette "Ana ekrana ekle" ile uygulama gibi açılır (HTTPS ya da localhost gerekir; `file://` altında service worker çalışmaz).
 - Dosya ekleyip değiştirince: `node scripts/sw-assets.mjs` (önbellek listesini ve sürümü yeniler).
+- Tablet (iPad, Android), masaüstü (Windows, macOS) ve iç ağ sunucusu paketleri: `paket/KURULUM.md`.
 
 ## Hazırlayanlar ve lisans
 

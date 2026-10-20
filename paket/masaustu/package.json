@@ -1,0 +1,53 @@
+{
+  "name": "hat-bakim",
+  "productName": "Hat Bakım",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hat Bakım Görüntüleyici: Windows ve macOS masaüstü paketi",
+  "author": "Liva Nur Maden, Ozden Onur Dalgic",
+  "license": "SEE LICENSE IN www/LICENSE",
+  "main": "main.js",
+  "scripts": {
+    "web": "node ../web-kopyala.mjs www",
+    "basla": "npm run web && electron .",
+    "win": "npm run web && electron-builder --win zip --x64",
+    "mac": "npm run web && electron-builder --mac --universal",
+    "win-kurulum": "npm run web && electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "tr.dalgicmaden.hatbakim",
+    "copyright": "© 2026 Liva Nur Maden, Ozden Onur Dalgic",
+    "files": [
+      "main.js",
+      "www/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "win": {
+      "target": [
+        "zip"
+      ],
+      "legalTrademarks": "Liva Nur Maden, Ozden Onur Dalgic"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "license": "www/LICENSE"
+    },
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "category": "public.app-category.education"
+    }
+  },
+  "devDependencies": {
+    "electron": "^44.9.1",
+    "electron-builder": "^26.15.3"
+  }
+}
